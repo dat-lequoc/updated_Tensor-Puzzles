@@ -780,3 +780,7 @@ for fn in fns:
 ## Updated environment
 
 The notebook now targets Python 3.12 or newer, PyTorch 2.14, NumPy 2.5, and the maintained `jaxtyping` annotation syntax. The old `torchtyping` dependency and Chalk Git fork have been removed; the example renderer is a small dependency-free SVG helper in `lib.py`. Install the pinned environment with `python -m pip install -r requirements.txt`.
+
+## Fork license
+
+Original contributions by dat-lequoc in this fork are licensed under [MITNC-1.0](LICENSE-MITNC).
